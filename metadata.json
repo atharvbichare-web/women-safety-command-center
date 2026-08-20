@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Remix Remix Remix Nagpur Police Command Center",
+  "description": "Real-time tactical command \u0026 dispatch dashboard for Nagpur District Police featuring live SOS emergency tracking, Random Forest ML crime risk zone mapping, PostGIS spatial dispatch, and dynamic patrol route optimization.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

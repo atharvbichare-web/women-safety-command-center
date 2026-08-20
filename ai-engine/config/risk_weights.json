@@ -1,0 +1,1 @@
+{"day":{"stalking":0.35,"vehicle":0.3,"encirclement":0.5,"blocking":0.55,"distress":0.7},"night":{"stalking":0.45,"vehicle":0.4,"encirclement":0.6,"blocking":0.65,"distress":0.8},"half_life_seconds":300}
